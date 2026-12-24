@@ -1,146 +1,156 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>bhromonbilash.com — This domain is owned by bixbd</title>
-  <style>
-    :root {
-      --ink: #1a1a2e;
-      --muted: #5c5c6e;
-      --accent: #0e7c66;
-      --bg: #faf9f6;
-      --card: #ffffff;
-      --border: #e8e6e0;
-    }
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="theme-color" content="#ffffff" />
+        <meta
+            name="description"
+            content="This domain is owned by bixbd. Contact info.bixbd@gmail.com or +880 1577263897 for inquiries."
+        />
+        <title>This domain is owned by bixbd</title>
+        <style>
+            :root {
+                color-scheme: light;
+                font-family: Arial, Helvetica, sans-serif;
+                color: #000;
+                background: #fff;
+            }
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+            *,
+            *::before,
+            *::after {
+                box-sizing: border-box;
+            }
 
-    body {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: var(--bg);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      color: var(--ink);
-      padding: 24px;
-    }
+            body {
+                margin: 0;
+                min-height: 100vh;
+                padding: 0 24px;
+                display: flex;
+                flex-direction: column;
+                -webkit-font-smoothing: antialiased;
+            }
 
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 48px 40px;
-      max-width: 480px;
-      width: 100%;
-      text-align: center;
-      box-shadow: 0 4px 24px rgba(26, 26, 46, 0.06);
-    }
+            header,
+            main,
+            footer {
+                width: 100%;
+                max-width: 640px;
+                margin-inline: auto;
+            }
 
-    .badge {
-      display: inline-block;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      background: rgba(14, 124, 102, 0.08);
-      border-radius: 999px;
-      padding: 6px 14px;
-      margin-bottom: 20px;
-    }
+            header {
+                padding-block: 32px;
+                font-size: 20px;
+                font-weight: 700;
+                letter-spacing: -0.6px;
+            }
 
-    h1 {
-      font-size: 28px;
-      font-weight: 700;
-      line-height: 1.3;
-      margin-bottom: 12px;
-    }
+            main {
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                padding-block: 64px;
+            }
 
-    .domain {
-      color: var(--accent);
-    }
+            .eyebrow {
+                margin: 0 0 24px;
+                font-size: 12px;
+                letter-spacing: 2px;
+                text-transform: uppercase;
+            }
 
-    p.lede {
-      color: var(--muted);
-      font-size: 15px;
-      line-height: 1.6;
-      margin-bottom: 32px;
-    }
+            h1 {
+                max-width: 600px;
+                margin: 0;
+                font-size: clamp(36px, 7vw, 60px);
+                font-weight: 400;
+                line-height: 1.12;
+                letter-spacing: -2px;
+                text-wrap: balance;
+            }
 
-    .contacts {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
+            h1 strong {
+                font-weight: 700;
+            }
 
-    .contact {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      padding: 14px 20px;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      text-decoration: none;
-      color: var(--ink);
-      font-size: 15px;
-      font-weight: 500;
-      transition: border-color 0.15s ease, background 0.15s ease;
-    }
+            .description {
+                margin: 24px 0 40px;
+                font-size: 16px;
+                line-height: 1.6;
+            }
 
-    .contact:hover {
-      border-color: var(--accent);
-      background: rgba(14, 124, 102, 0.04);
-    }
+            address {
+                border-top: 1px solid #000;
+                font-style: normal;
+            }
 
-    .contact svg {
-      width: 18px;
-      height: 18px;
-      stroke: var(--accent);
-      flex-shrink: 0;
-    }
+            .contact-row {
+                display: flex;
+                justify-content: space-between;
+                align-items: baseline;
+                gap: 16px;
+                padding-block: 20px;
+                border-bottom: 1px solid #000;
+                font-size: 15px;
+                line-height: 1.5;
+            }
 
-    footer {
-      margin-top: 32px;
-      font-size: 13px;
-      color: var(--muted);
-    }
+            a {
+                color: inherit;
+                text-decoration: underline;
+                text-underline-offset: 4px;
+                overflow-wrap: anywhere;
+            }
 
-    footer a {
-      color: var(--ink);
-      text-decoration: none;
-      font-weight: 600;
-    }
+            a:hover {
+                text-decoration-thickness: 2px;
+            }
 
-    footer a:hover {
-      color: var(--accent);
-    }
-  </style>
-</head>
-<body>
-  <main class="card">
-    <span class="badge">Domain ownership</span>
-    <h1>This domain is owned by <span class="domain">bixbd</span>.</h1>
-    <p class="lede">For any inquiries about <strong>bhromonbilash.com</strong>, please get in touch.</p>
+            a:focus-visible {
+                outline: 2px solid #000;
+                outline-offset: 6px;
+            }
 
-    <div class="contacts">
-      <a class="contact" href="mailto:info.bixbd@gmail.com">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
-        info.bixbd@gmail.com
-      </a>
-      <a class="contact" href="tel:+8801577263897">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        +880 1577263897
-      </a>
-    </div>
+            footer {
+                padding-block: 24px;
+                font-size: 12px;
+                line-height: 1.5;
+            }
 
-    <footer>Powered by <a href="https://bixbd.com" rel="noopener">BIXBD</a></footer>
-  </main>
-</body>
+            @supports (min-height: 100svh) {
+                body {
+                    min-height: 100svh;
+                }
+            }
+
+            @media (max-width: 420px) {
+                .contact-row {
+                    flex-direction: column;
+                    gap: 8px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <header>bixbd</header>
+        <main>
+            <p class="eyebrow">Domain ownership</p>
+            <h1>This domain is owned by <strong>bixbd.</strong></h1>
+            <p class="description">For any inquiries, please get in touch.</p>
+            <address aria-label="Contact bixbd">
+                <div class="contact-row">
+                    <span>Email</span>
+                    <a href="mailto:info.bixbd@gmail.com">info.bixbd@gmail.com</a>
+                </div>
+                <div class="contact-row">
+                    <span>Phone</span>
+                    <a href="tel:+8801577263897">+880 1577263897</a>
+                </div>
+            </address>
+        </main>
+        <footer>Owned by bixbd. All rights reserved.</footer>
+    </body>
 </html>
