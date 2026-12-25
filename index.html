@@ -36,7 +36,7 @@
             main,
             footer {
                 width: 100%;
-                max-width: 640px;
+                max-width: 1240px;
                 margin-inline: auto;
             }
 
@@ -49,10 +49,11 @@
 
             main {
                 flex: 1;
-                display: flex;
-                flex-direction: column;
-                justify-content: center;
-                padding-block: 64px;
+                display: grid;
+                grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+                gap: clamp(48px, 7vw, 104px);
+                align-items: center;
+                padding-block: 32px;
             }
 
             .eyebrow {
@@ -65,7 +66,7 @@
             h1 {
                 max-width: 600px;
                 margin: 0;
-                font-size: clamp(36px, 7vw, 60px);
+                font-size: clamp(36px, 4.6vw, 60px);
                 font-weight: 400;
                 line-height: 1.12;
                 letter-spacing: -2px;
@@ -114,6 +115,62 @@
                 outline-offset: 6px;
             }
 
+            .domains h2 {
+                margin: 0 0 16px;
+                font-size: 16px;
+                font-weight: 400;
+                line-height: 1.6;
+            }
+
+            .domains ul {
+                margin: 0;
+                padding: 0;
+                list-style: none;
+                border-top: 1px solid #000;
+            }
+
+            .domains li {
+                border-bottom: 1px solid #000;
+            }
+
+            .domains a {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                align-items: baseline;
+                gap: 0 16px;
+                padding-block: 9px;
+                text-decoration: none;
+                transition: padding 0.18s ease-out;
+            }
+
+            .domains .name {
+                font-size: clamp(21px, 2.5vw, 34px);
+                line-height: 1.2;
+                letter-spacing: -0.04em;
+            }
+
+            .domains .name b {
+                font-weight: 700;
+            }
+
+            .domains .note {
+                font-size: 14px;
+                line-height: 1.5;
+            }
+
+            .domains a:hover,
+            .domains a:focus-visible,
+            .domains a[aria-current] {
+                padding-inline: 14px;
+                color: #fff;
+                background: #000;
+            }
+
+            .domains a:focus-visible {
+                outline-offset: 2px;
+            }
+
             footer {
                 padding-block: 24px;
                 font-size: 12px;
@@ -123,6 +180,20 @@
             @supports (min-height: 100svh) {
                 body {
                     min-height: 100svh;
+                }
+            }
+
+            @media (max-width: 900px) {
+                main {
+                    grid-template-columns: minmax(0, 1fr);
+                    gap: 72px;
+                    padding-block: 40px 56px;
+                }
+            }
+
+            @media (prefers-reduced-motion: reduce) {
+                .domains a {
+                    transition: none;
                 }
             }
 
@@ -137,20 +208,51 @@
     <body>
         <header>bixbd</header>
         <main>
-            <p class="eyebrow">Domain ownership</p>
-            <h1>This domain is owned by <strong>bixbd.</strong></h1>
-            <p class="description">For any inquiries, please get in touch.</p>
-            <address aria-label="Contact bixbd">
-                <div class="contact-row">
-                    <span>Email</span>
-                    <a href="mailto:info.bixbd@gmail.com">info.bixbd@gmail.com</a>
-                </div>
-                <div class="contact-row">
-                    <span>Phone</span>
-                    <a href="tel:+8801577263897">+880 1577263897</a>
-                </div>
-            </address>
+            <section>
+                <p class="eyebrow">Domain ownership</p>
+                <h1>This domain is owned by <strong>bixbd.</strong></h1>
+                <p class="description">For any inquiries, please get in touch.</p>
+                <address aria-label="Contact bixbd">
+                    <div class="contact-row">
+                        <span>Email</span>
+                        <a href="mailto:info.bixbd@gmail.com">info.bixbd@gmail.com</a>
+                    </div>
+                    <div class="contact-row">
+                        <span>Phone</span>
+                        <a href="tel:+8801577263897">+880 1577263897</a>
+                    </div>
+                </address>
+            </section>
+            <section class="domains" aria-labelledby="domains-title">
+                <h2 id="domains-title">All of these domains are part of bixbd.</h2>
+                <ul>
+                    <li><a href="https://bixbd.com"><span class="name"><b>bixbd</b>.com</span><span class="note">Digital agency</span></a></li>
+                    <li><a href="https://deshistores.com"><span class="name"><b>deshistores</b>.com</span><span class="note">POS for shops</span></a></li>
+                    <li><a href="https://metricpin.com"><span class="name"><b>metricpin</b>.com</span><span class="note">Metric tracking</span></a></li>
+                    <li><a href="https://muslimdailylife.com"><span class="name"><b>muslimdailylife</b>.com</span><span class="note">Prayer times</span></a></li>
+                    <li><a href="https://kahinivideo.dev"><span class="name"><b>kahinivideo</b>.dev</span></a></li>
+                    <li><a href="https://kothashathi.com"><span class="name"><b>kothashathi</b>.com</span></a></li>
+                    <li><a href="https://madhupurexpress.com"><span class="name"><b>madhupurexpress</b>.com</span></a></li>
+                    <li><a href="https://tulonakori.com"><span class="name"><b>tulonakori</b>.com</span></a></li>
+                    <li><a href="https://bhromonbilash.com"><span class="name"><b>bhromonbilash</b>.com</span></a></li>
+                    <li><a href="https://housefinderbangladesh.com"><span class="name"><b>housefinderbangladesh</b>.com</span></a></li>
+                    <li><a href="https://myalumnios.com"><span class="name"><b>myalumnios</b>.com</span></a></li>
+                </ul>
+            </section>
         </main>
         <footer>Owned by bixbd. All rights reserved.</footer>
+        <script>
+            // Mark the domain being visited. "name.com.localhost" works for local previews.
+            const host = location.hostname.replace(/^www\./, "").replace(/\.localhost$/, "");
+            for (const link of document.querySelectorAll(".domains a")) {
+                if (new URL(link.href).hostname !== host) continue;
+                link.setAttribute("aria-current", "page");
+                link.querySelector(".note")?.remove();
+                const note = document.createElement("span");
+                note.className = "note";
+                note.textContent = "You are here";
+                link.append(note);
+            }
+        </script>
     </body>
 </html>
